@@ -1,0 +1,17 @@
+{
+  "routes": [
+    { "path": "/", "title": "AMS | Intelligence Behind Every Infrastructure" },
+    { "path": "/contact", "title": "Talk to AMS | Senshost demonstration" },
+    { "path": "/solutions/asset-management", "title": "Asset Management | AMS" },
+    { "path": "/solutions/breakdown-incident-management", "title": "Breakdown & Incident Management | AMS" },
+    { "path": "/solutions/work-order-management", "title": "Work Order Management | AMS" },
+    { "path": "/solutions/preventive-maintenance", "title": "Preventive Maintenance | AMS" },
+    { "path": "/solutions/worker-attendance", "title": "Worker Attendance | AMS" },
+    { "path": "/solutions/indoor-asset-tracking", "title": "Indoor Asset Tracking | AMS" },
+    { "path": "/solutions/iot-monitoring", "title": "IoT Solutions Overview | AMS" },
+    { "path": "/solutions/power-monitoring", "title": "Power Monitoring | AMS" },
+    { "path": "/solutions/environment-monitoring", "title": "Environment Monitoring | AMS" },
+    { "path": "/solutions/water-monitoring", "title": "Water Monitoring | AMS" },
+    { "path": "/solutions/vibration-monitoring", "title": "Vibration Monitoring | AMS" }
+  ]
+}
