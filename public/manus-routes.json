@@ -3,6 +3,8 @@
     { "path": "/", "title": "AMS | Intelligence Behind Every Infrastructure" },
     { "path": "/contact", "title": "Talk to AMS | Senshost demonstration" },
     { "path": "/solutions/asset-management", "title": "Asset Management | AMS" },
+    { "path": "/solutions/asset-auditing", "title": "Asset Auditing Software | Senshost by AMS" },
+    { "path": "/solutions/asset-inspection", "title": "Asset Inspection Software | Senshost by AMS" },
     { "path": "/solutions/breakdown-incident-management", "title": "Breakdown & Incident Management | AMS" },
     { "path": "/solutions/work-order-management", "title": "Work Order Management | AMS" },
     { "path": "/solutions/preventive-maintenance", "title": "Preventive Maintenance | AMS" },
