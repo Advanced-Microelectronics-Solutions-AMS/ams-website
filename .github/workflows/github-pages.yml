@@ -30,7 +30,7 @@ jobs:
       - name: Build static site for GitHub Pages
         run: pnpm build
         env:
-          NEXT_PUBLIC_BASE_PATH: /ams-2026-website
+          NEXT_PUBLIC_BASE_PATH: /ams-website
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
