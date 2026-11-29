@@ -4,12 +4,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { solutions } from "@/data/solutions";
+import { sitePath } from "@/lib/site-path";
 
-const companyLogo = "/manus-storage/pasted_file_JjEera_image_e163dedd.png";
+const companyLogo = "/images/brand/ams-logo.png";
 
 export function Brand() {
   return <Link href="/" className="brand" aria-label="AMS home">
-    <Image src={companyLogo} alt="AMS company logo" width={420} height={124} className="brand-logo" sizes="(max-width: 760px) 128px, 156px" />
+    <Image src={sitePath(companyLogo)} alt="AMS company logo" width={420} height={124} className="brand-logo" sizes="(max-width: 760px) 128px, 156px" />
   </Link>;
 }
 
