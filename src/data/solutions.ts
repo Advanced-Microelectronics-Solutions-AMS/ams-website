@@ -21,5 +21,61 @@ export const solutions: Solution[] = [
 
  {slug:"asset-auditing",title:"Asset Auditing",navTitle:"Asset Auditing",category:"Facility Management",eyebrow:"Asset management · Asset verification",headline:"Know where every asset is, and prove it.",dek:"Schedule focused physical asset audits, verify records with mobile QR scanning and close with a clear view of what was found—and what was not.",meta:"Asset audit software for scheduled, trackable QR verification, audit history and asset register accuracy.",seoTitle:"Asset Auditing Software | Senshost by AMS",seoDescription:"Scheduled asset audits with mobile QR verification, accountable scan history, location exceptions and clear missing-asset reporting from Senshost.",keywords:["asset audit software","asset verification","physical asset audit","QR asset audit","asset register accuracy"],challenge:"When asset records are not checked against the spaces teams actually use, misplaced equipment and outdated registers are harder to identify and resolve.",answer:"Senshost Asset Auditing organises scheduled verification sessions around selected assets and locations. Auditors scan QR codes as they work, record who checked each asset and when, and capture location exceptions without automatically overwriting the registered location.",image:"/manus-storage/facility-network-hero_1e2dfea3.webp",imageAlt:"Concept illustration of a connected facility representing asset records across its spaces; not a Senshost product screenshot.",features:["Filter the audit scope by item group, category, location, building, level, room, brand and vendor; review the matching count before scheduling.","Set a planned start date and responsible handler, then record the actual time when the handler or authorised manager starts the session.","Guide authorised auditors through current rooms and levels with remaining unaudited assets shown first.","Scan asset QR codes on a phone and record the auditor and timestamp; repeat scans do not double count an asset.","Record where an asset was found and add a remark without automatically changing its registered location.","Complete with an audit percentage and missing count; unscanned assets are marked Missing.","See each asset's last audit date and auditing user, and retain its per-asset audit history."],stages:["Define audit scope","Schedule & assign","Start session","Scan by room","Review results"],industries:["Healthcare","Commercial property","Industrial facilities","Campuses"],related:["asset-management","asset-inspection","indoor-asset-tracking","work-order-management"],proof:"QR scanning requires an asset QR code and a phone camera. Bluetooth automatic location detection is not presented as available; it is on the roadmap."},
  {slug:"asset-inspection",title:"Asset Inspection",navTitle:"Asset Inspection",category:"Facility Management",eyebrow:"Asset management · Condition checks",headline:"From checklist to corrective action, in one platform.",dek:"Create consistent, scored inspections for each asset, capture evidence on site and connect failed checks to corrective work when configured.",meta:"Asset inspection software with a digital inspection checklist, configurable forms, scored results and corrective work-order options.",seoTitle:"Asset Inspection Software | Senshost by AMS",seoDescription:"Build digital asset checklists, capture on-site evidence, score inspections and connect failed checks to corrective work with Senshost.",keywords:["asset inspection software","digital inspection checklist","equipment inspection app","inspection form builder","corrective work order"],challenge:"Paper checklists and disconnected evidence make it harder to compare inspections, understand an asset's condition and follow a failed check through to action.",answer:"Senshost Asset Inspection lets teams build forms for asset types or categories, complete them on a phone or tablet, record answer-level evidence and calculate a Pass or Fail result against the configured pass percentage. Approval, recurring due dates and corrective work orders can be configured to suit the process.",image:"/manus-storage/senshost-service-record_4565765c.webp",imageAlt:"Senshost brochure service checklist and record screen illustrating a digital inspection workflow.",features:["Build per-asset forms with text, Yes/No, Pass/Fail or choice answers, required items, weighted scoring and required attachments.","Assign forms by asset type or category and inspect the asset on a phone or tablet.","Save progress and add comments, photos or files to individual answers.","Optionally route submissions for approval; approvers can approve or reject with a reason, and rejected forms return for correction.","Calculate a score against the configured pass percentage and record a Pass or Fail result.","Optionally create a corrective work order for a failed inspection when configured.","Set recurring inspection frequency and calculate the next due date for each asset."],stages:["Build the form","Assign to assets","Inspect on site","Review & score","Act & reschedule"],industries:["Healthcare","Industrial facilities","Commercial property","Campuses"],related:["asset-management","asset-auditing","work-order-management","preventive-maintenance"],proof:"External request forms such as permit-to-work are part of the same forms platform; no separate request-form page is linked here."}
+,
+{
+  "slug": "forms-and-requests",
+  "title": "Forms & Requests",
+  "navTitle": "Forms & Requests",
+  "category": "Facility Management",
+  "eyebrow": "Facility management · Forms & requests",
+  "headline": "Build the form. Route the approval. Keep the record.",
+  "dek": "Create reusable no-code forms, collect requests and evaluations, and connect approvals, inspections and follow-up in Senshost.",
+  "meta": "No-code facility forms, approval workflows, external requests and digital evaluations linked to assets.",
+  "challenge": "Paper forms and scattered email chains can separate a request from its answers, approver and next step—leaving teams to chase updates and reconstruct the history.",
+  "answer": "Senshost Forms & Requests lets facility teams build reusable forms without code and collect each submission as a Form Request. Route applications for approval or configure evaluation forms to check an asset, calculate a result and connect a failed check to corrective work when configured.",
+  "image": "/manus-storage/facility-network-hero_1e2dfea3.webp",
+  "imageAlt": "Conceptual connected-facility artwork; it does not depict Senshost forms, requests or permits.",
+  "features": [
+    "Create reusable no-code Forms with a title, description and question list; each submission becomes a Form Request with answers, status, result where configured, submitter and approver.",
+    "Configure text, Yes/No, Pass/Fail or choice answers, required questions, weighted scoring and a required attachment per question.",
+    "Route approval to named users or a user group, or configure a form with no approval.",
+    "Set a pass percentage for automatic Pass or Fail results; when configured, a failure can create a corrective work order.",
+    "Link an evaluation form to an asset type or category and set an inspection frequency to work out due dates.",
+    "Move requests through Ongoing, Pending Approval, then Completed or Rejected; corrected rejected requests can be resubmitted with history retained.",
+    "Share secure public links for external applicants without login; collect their name, company and email.",
+    "Give external applicants an immediate ticket number and acknowledgement; approvers review in Senshost and applicants receive an outcome email, with a generated permit PDF on approval.",
+    "Search external tickets by number; protect public requests with built-in rate limiting and honeypot protection, with optional CAPTCHA."
+  ],
+  "stages": [
+    "Build reusable form",
+    "Share or assign",
+    "Submit a Form Request",
+    "Review and approve",
+    "Record outcome or permit PDF"
+  ],
+  "industries": [
+    "Healthcare",
+    "Commercial property",
+    "Contractor operations",
+    "Campuses and workplaces"
+  ],
+  "related": [
+    "asset-inspection",
+    "asset-auditing",
+    "work-order-management",
+    "asset-management"
+  ],
+  "proof": "Workflow, approval, scoring, attachments, due dates and corrective work are configured for the form and deployment. Permit PDFs contain request details and answers; no regulatory certification, digital signature or SMS capability is claimed.",
+  "seoTitle": "Digital Forms & Requests | Senshost by AMS",
+  "seoDescription": "Build no-code facility forms, route approvals, collect external requests and connect inspections to assets and work orders with Senshost.",
+  "keywords": [
+    "digital permit to work software",
+    "facility request management",
+    "custom form builder",
+    "contractor permit system",
+    "digital inspection forms",
+    "e-permit"
+  ]
+}
 ];
 export const solutionBySlug = Object.fromEntries(solutions.map(s => [s.slug, s])) as Record<string, Solution>;

@@ -26,6 +26,7 @@ export function AssetFeatureSections({ slug }: { slug: string }) {
         </Link>
         <Link href="/solutions/asset-management#asset-qr-identification">Explore QR asset identification <span>↗</span></Link>
         {!isAudit && <Link href="/solutions/work-order-management">Explore work order management <span>↗</span></Link>}
+        {!isAudit && <Link href="/solutions/forms-and-requests">Explore Forms &amp; Requests <span>↗</span></Link>}
       </div>
     </section>}
     <section className="asset-faq" aria-labelledby="asset-faq-title">
@@ -48,11 +49,12 @@ export function AssetManagementToolkit() {
     { id: "asset-auditing", number: "01", title: "Asset Auditing", text: "Verify physical presence and where each asset was found, with scheduled QR audits and a traceable result." },
     { id: "asset-inspection", number: "02", title: "Asset Inspection", text: "Check asset condition with configurable digital forms, recorded evidence and scored results." },
     { id: "asset-qr-identification", number: "03", title: "QR identification", text: "Use QR identification to open the relevant asset record and support on-site verification.", anchor: true },
-    { id: "preventive-maintenance", number: "04", title: "Maintenance", text: "Connect asset records with planned servicing and maintenance history." }
+    { id: "preventive-maintenance", number: "04", title: "Maintenance", text: "Connect asset records with planned servicing and maintenance history." },
+    { id: "forms-and-requests", number: "05", title: "Forms & Requests", text: "Build reusable forms, route approvals and collect external requests for permits, inspections and service." }
   ];
   return <section className="asset-toolkit" aria-labelledby="asset-toolkit-title">
     <div className="asset-toolkit-heading">
-      <span className="eyebrow">ASSET MANAGEMENT / FIELD WORK</span>
+      <span className="eyebrow">FACILITY MANAGEMENT / FIELD WORK</span>
       <h2 id="asset-toolkit-title">Know what you have.<br/>Check it. Care for it.</h2>
       <p>Asset auditing verifies presence and location; asset inspection checks condition. QR identification and maintenance connect those activities to the asset record and lifecycle.</p>
     </div>
